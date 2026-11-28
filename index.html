@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>何子墨 · 个人主页 | 666228.xyz</title>
-  <meta name="description" content="何子墨的个人主页与技术门户：精选自托管与开源工具 CMSingBox、Cosmo Mail、Cosmo Note、CosmoSSH、Cosmo 2FA、灵境玄机阁与 Cosmo NPS，配备完整文档中心、数字商店购买与快速联络通道。">
-  <meta name="keywords" content="何子墨, 666228.xyz, CMSingBox, Cosmo Mail, Cosmo Note, CosmoSSH, Cosmo 2FA, 灵境玄机阁, Cosmo NPS, SwiCV Shop, SSH 客户端, SFTP, 内网穿透, Sing-box, 周易八字, 星脉笔记, 自托管, 个人主页">
+  <meta name="description" content="何子墨的个人主页与技术门户：精选自托管与开源工具 CMSingBox、Cosmo Mail、Cosmo Note、CosmoSSH、Cosmo Firewall、Cosmo 2FA、灵境玄机阁与 Cosmo NPS，配备完整文档中心、数字商店购买与快速联络通道。">
+  <meta name="keywords" content="何子墨, 666228.xyz, CMSingBox, Cosmo Mail, Cosmo Note, CosmoSSH, Cosmo Firewall, Cosmo 2FA, 灵境玄机阁, Cosmo NPS, SwiCV Shop, SSH 客户端, SFTP, 防火墙, ipset, 内网穿透, Sing-box, 周易八字, 星脉笔记, 自托管, 个人主页">
   <meta name="author" content="何子墨">
 
   <!-- OpenGraph / Social Meta -->
@@ -1447,13 +1447,13 @@
         <div>
           <div class="section-eyebrow">Projects &amp; Cloud Services</div>
           <h2 class="section-heading">精选项目与服务</h2>
-          <p class="section-caption">涵盖自托管代理管理平台、多邮箱聚合系统、知识库笔记、跨平台 SSH 终端、安全二步验证、周易八字测算与高可用内网穿透平台，配备完整在线文档。</p>
+          <p class="section-caption">涵盖自托管代理管理平台、多邮箱聚合系统、知识库笔记、跨平台 SSH 终端、智能防火墙、安全二步验证、周易八字测算与高可用内网穿透平台，配备完整在线文档。</p>
         </div>
 
         <!-- 苹果分段选择器 -->
         <div class="segmented-tabs" role="tablist" aria-label="项目分类筛选">
-          <button class="seg-tab-btn active" data-filter="all" type="button">全部展示 (7)</button>
-          <button class="seg-tab-btn" data-filter="tool" type="button">开源工具 (4)</button>
+          <button class="seg-tab-btn active" data-filter="all" type="button">全部展示 (8)</button>
+          <button class="seg-tab-btn" data-filter="tool" type="button">开源工具 (5)</button>
           <button class="seg-tab-btn" data-filter="service" type="button">在线服务 (3)</button>
         </div>
       </div>
@@ -1611,7 +1611,42 @@
           </div>
         </article>
 
-        <!-- 5. Cosmo 2FA -->
+        <!-- 5. Cosmo Firewall -->
+        <article class="project-card" data-category="tool" aria-label="Cosmo Firewall 项目卡片">
+          <div class="card-top">
+            <div class="card-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <span class="card-badge">开源 · 安全防护</span>
+          </div>
+
+          <div class="card-title-group">
+            <h3 class="card-title">Cosmo Firewall</h3>
+            <span class="card-subtitle">Linux 智能防扫描与内核级防火墙控制台</span>
+          </div>
+
+          <p class="card-desc">
+            轻量级、零第三方依赖的全端口（1–65535）智能防扫描与 Linux 内核防火墙控制台。集成全端口哨兵诱捕、conntrack 横向扫段监控、SSHD/Nginx/Docker 漏洞日志联动与 ipset/iptables 毫秒级内核丢包。
+          </p>
+
+          <div class="chips-wrap">
+            <span class="chip-item">全端口哨兵诱捕</span>
+            <span class="chip-item">内核级 ipset 封禁</span>
+            <span class="chip-item">conntrack 防扫段</span>
+            <span class="chip-item">SSH/Nginx 日志联动</span>
+            <span class="chip-item">IP/CIDR 白名单</span>
+            <span class="chip-item">一键脚本部署</span>
+          </div>
+
+          <div class="card-actions">
+            <a class="action-btn-main" href="https://github.com/qwernot/Cosmo-Firewall" target="_blank" rel="noopener">
+              <span>GitHub 项目</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- 6. Cosmo 2FA -->
         <article class="project-card" data-category="service" aria-label="Cosmo 2FA 项目卡片">
           <div class="card-top">
             <div class="card-icon-box" aria-hidden="true">
@@ -1646,7 +1681,7 @@
           </div>
         </article>
 
-        <!-- 6. 灵境玄机阁 -->
+        <!-- 7. 灵境玄机阁 -->
         <article class="project-card" data-category="service" aria-label="灵境玄机阁 项目卡片">
           <div class="card-top">
             <div class="card-icon-box" aria-hidden="true">
@@ -1681,7 +1716,7 @@
           </div>
         </article>
 
-        <!-- 7. Cosmo NPS -->
+        <!-- 8. Cosmo NPS -->
         <article class="project-card" data-category="service" aria-label="Cosmo NPS 项目卡片">
           <div class="card-top">
             <div class="card-icon-box" aria-hidden="true">
