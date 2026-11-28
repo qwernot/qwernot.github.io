@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>何子墨 · 个人主页 | 666228.xyz</title>
-  <meta name="description" content="何子墨的个人主页与技术门户：精选自托管工具 CMSingBox、Cosmo Mail、Cosmo Note、Cosmo 2FA、灵境玄机阁与 Cosmo NPS，配备完整文档中心、数字商店购买与快速联络通道。">
-  <meta name="keywords" content="何子墨, 666228.xyz, CMSingBox, Cosmo Mail, Cosmo Note, Cosmo 2FA, 灵境玄机阁, Cosmo NPS, SwiCV Shop, 内网穿透, Sing-box, 周易八字, 星脉笔记, 自托管, 个人主页">
+  <meta name="description" content="何子墨的个人主页与技术门户：精选自托管与开源工具 CMSingBox、Cosmo Mail、Cosmo Note、CosmoSSH、Cosmo 2FA、灵境玄机阁与 Cosmo NPS，配备完整文档中心、数字商店购买与快速联络通道。">
+  <meta name="keywords" content="何子墨, 666228.xyz, CMSingBox, Cosmo Mail, Cosmo Note, CosmoSSH, Cosmo 2FA, 灵境玄机阁, Cosmo NPS, SwiCV Shop, SSH 客户端, SFTP, 内网穿透, Sing-box, 周易八字, 星脉笔记, 自托管, 个人主页">
   <meta name="author" content="何子墨">
 
   <!-- OpenGraph / Social Meta -->
@@ -1447,13 +1447,13 @@
         <div>
           <div class="section-eyebrow">Projects &amp; Cloud Services</div>
           <h2 class="section-heading">精选项目与服务</h2>
-          <p class="section-caption">涵盖自托管代理管理平台、多邮箱聚合系统、知识库笔记、安全二步验证、周易八字测算与高可用内网穿透平台，配备完整在线文档。</p>
+          <p class="section-caption">涵盖自托管代理管理平台、多邮箱聚合系统、知识库笔记、跨平台 SSH 终端、安全二步验证、周易八字测算与高可用内网穿透平台，配备完整在线文档。</p>
         </div>
 
         <!-- 苹果分段选择器 -->
         <div class="segmented-tabs" role="tablist" aria-label="项目分类筛选">
-          <button class="seg-tab-btn active" data-filter="all" type="button">全部展示 (6)</button>
-          <button class="seg-tab-btn" data-filter="tool" type="button">开源工具 (3)</button>
+          <button class="seg-tab-btn active" data-filter="all" type="button">全部展示 (7)</button>
+          <button class="seg-tab-btn" data-filter="tool" type="button">开源工具 (4)</button>
           <button class="seg-tab-btn" data-filter="service" type="button">在线服务 (3)</button>
         </div>
       </div>
@@ -1572,7 +1572,46 @@
           </div>
         </article>
 
-        <!-- 4. Cosmo 2FA -->
+        <!-- 4. CosmoSSH -->
+        <article class="project-card" data-category="tool" aria-label="CosmoSSH 项目卡片">
+          <div class="card-top">
+            <div class="card-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            </div>
+            <span class="card-badge">开源 · 桌面客户端</span>
+          </div>
+
+          <div class="card-title-group">
+            <h3 class="card-title">CosmoSSH</h3>
+            <span class="card-subtitle">现代化跨平台 SSH 终端与 SFTP 客户端</span>
+          </div>
+
+          <p class="card-desc">
+            专为运维与开发者打造的轻量级跨平台桌面终端。集成高性能 SSH 交互终端、双栏拖拽 SFTP 文件管理、零侵入远程硬件实时监控，以及基于 Cloudflare Workers 的零知识端到端加密（E2EE）跨端云同步。
+          </p>
+
+          <div class="chips-wrap">
+            <span class="chip-item">SSH 交互终端</span>
+            <span class="chip-item">双栏 SFTP 传输</span>
+            <span class="chip-item">实时硬件监控</span>
+            <span class="chip-item">E2EE 加密云同步</span>
+            <span class="chip-item">硬件级密钥加密</span>
+            <span class="chip-item">跨平台桌面端</span>
+          </div>
+
+          <div class="card-actions">
+            <a class="action-btn-main" href="https://github.com/qwernot/CosmoSSH/releases" target="_blank" rel="noopener">
+              <span>下载安装包</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <a class="action-btn-sub" href="https://github.com/qwernot/CosmoSSH" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2 0 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.3 2.8.1 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              <span>GitHub 源码</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 5. Cosmo 2FA -->
         <article class="project-card" data-category="service" aria-label="Cosmo 2FA 项目卡片">
           <div class="card-top">
             <div class="card-icon-box" aria-hidden="true">
@@ -1607,7 +1646,7 @@
           </div>
         </article>
 
-        <!-- 5. 灵境玄机阁 -->
+        <!-- 6. 灵境玄机阁 -->
         <article class="project-card" data-category="service" aria-label="灵境玄机阁 项目卡片">
           <div class="card-top">
             <div class="card-icon-box" aria-hidden="true">
@@ -1642,7 +1681,7 @@
           </div>
         </article>
 
-        <!-- 6. Cosmo NPS -->
+        <!-- 7. Cosmo NPS -->
         <article class="project-card" data-category="service" aria-label="Cosmo NPS 项目卡片">
           <div class="card-top">
             <div class="card-icon-box" aria-hidden="true">
